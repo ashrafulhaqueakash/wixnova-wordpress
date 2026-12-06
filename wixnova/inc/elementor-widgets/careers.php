@@ -84,6 +84,7 @@ class Wixnova_Widget_careers extends Wixnova_Widget_Base {
                 'heart' => __( 'Heart', 'wixnova' ),
                 'book' => __( 'Book', 'wixnova' ),
                 'clock' => __( 'Clock', 'wixnova' ),
+                'laptop' => __( 'Laptop', 'wixnova' ),
                 'star' => __( 'Star', 'wixnova' ),
             ),
             'default' => 'globe',
@@ -98,6 +99,24 @@ class Wixnova_Widget_careers extends Wixnova_Widget_Base {
             'type' => \Elementor\Controls_Manager::TEXTAREA,
             'default' => 'Work from anywhere. Quarterly offsites in places worth flying for.',
         ) );
+        /* v2.0.20: perks heading controls — the source perks section has a
+           SectionHead (label + giant two-line heading), not the bare
+           "Perks" h3 the old render printed. */
+        $this->add_control( 'perks_label', array(
+            'label' => __( 'Perks label', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::TEXT,
+            'default' => 'Life at Wixnova',
+        ) );
+        $this->add_control( 'perks_line1', array(
+            'label' => __( 'Perks headline line 1', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::TEXT,
+            'default' => 'Perks that actually',
+        ) );
+        $this->add_control( 'perks_line2', array(
+            'label' => __( 'Perks headline line 2 (lime)', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::TEXT,
+            'default' => 'move the needle.',
+        ) );
         $this->add_control( 'perks', array(
             'label' => __( 'Perks (manual)', 'wixnova' ),
             'type' => \Elementor\Controls_Manager::REPEATER,
@@ -108,7 +127,7 @@ class Wixnova_Widget_careers extends Wixnova_Widget_Base {
                 array( 'icon' => 'heart', 'title' => 'Full health cover', 'desc' => 'Medical, dental, mental health, and an annual wellness stipend.' ),
                 array( 'icon' => 'book', 'title' => 'Learn budget', 'desc' => '$2.5k a year for courses, conferences, books, or that fancy course.' ),
                 array( 'icon' => 'clock', 'title' => 'Real time off', 'desc' => 'Unlimited PTO with a 25-day minimum. We actually mean it.' ),
-                array( 'icon' => 'star', 'title' => 'Home-office stipend', 'desc' => 'Desk, chair, display, the works. Replaceable every 3 years.' ),
+                array( 'icon' => 'laptop', 'title' => 'Home-office stipend', 'desc' => 'Desk, chair, display, the works. Replaceable every 3 years.' ),
             ),
             'title_field' => '{{{ title }}}',
             'condition' => array( 'source' => 'manual' ),
@@ -140,6 +159,24 @@ class Wixnova_Widget_careers extends Wixnova_Widget_Base {
         $this->end_controls_section();
         $this->motion_controls();
         $this->wixnova_layout_controls( 4 );
+        /* v2.0.20: the perks grid has its OWN columns control. It used to
+           read the shared `columns` setting through the perks render's
+           hardcoded 2-col classes, so it was 2-across at every width.
+           Source lays perks out 3-across on desktop (lg:grid-cols-3),
+           2 on tablet, 1 on mobile — those are the defaults here. */
+        $this->start_controls_section( 'perks_layout_section', array(
+            'label' => __( 'Perks layout', 'wixnova' ),
+            'tab'   => \Elementor\Controls_Manager::TAB_LAYOUT,
+        ) );
+        $this->add_responsive_control( 'perk_columns', array(
+            'label' => __( 'Perk columns', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::SELECT,
+            'options' => array( '1' => '1', '2' => '2', '3' => '3', '4' => '4' ),
+            'desktop_default' => '3',
+            'tablet_default'  => '2',
+            'mobile_default'  => '1',
+        ) );
+        $this->end_controls_section();
         $this->style_controls();
         $this->wixnova_common_style_controls();
     }
@@ -190,10 +227,24 @@ class Wixnova_Widget_careers extends Wixnova_Widget_Base {
             echo '</div>';
         }
         if ( $perks ) {
-            echo '<h3 class="cond wix-fs-8 wix-mt-16">Perks</h3><ul class="check-list wix-grid wix-cols-2 wix-mt-6">';
+            /* v2.0.20: source-faithful perks — SectionHead (label + giant
+               two-line heading) over a 3-col card grid: icon on top, title
+               below, desc below that. The old render put .check-list on a
+               flex row, so every perk showed a stray ✓ bubble floating
+               beside its icon — the source has no checkmarks on perks at
+               all — and the grid was 2 cols at every width. */
+            $perks_label = isset( $settings['perks_label'] ) ? $settings['perks_label'] : 'Life at Wixnova';
+            $perks_line1 = isset( $settings['perks_line1'] ) ? $settings['perks_line1'] : 'Perks that actually';
+            $perks_line2 = isset( $settings['perks_line2'] ) ? $settings['perks_line2'] : 'move the needle.';
+            echo '<div class="wix-mt-16">';
+            if ( '' !== $perks_label ) {
+                echo '<p class="label">' . esc_html( $perks_label ) . '</p>';
+            }
+            echo '<h2 class="cond text-giant wix-mt-5"' . $this->wixnova_split_attr( $settings ) . '>' . esc_html( $perks_line1 ) . '<br><span class="text-lime-700">' . esc_html( $perks_line2 ) . '</span></h2></div>';
+            echo '<ul class="' . $this->wixnova_grid_classes( $settings, 3, 2, 1, 'perk_columns' ) . ' wix-list-none wix-p-0 wix-mt-10"' . $this->wixnova_stagger_attr( $settings ) . '>';
             foreach ( $perks as $perk ) {
                 $icon = isset( $perk['icon'] ) ? $perk['icon'] : 'star';
-                echo '<li class="wix-d-flex wix-gap-4 wix-items-start wix-mb-5"><span class="icon-sticker wix-shrink-0">' . wixnova_icon_svg( $icon, 22 ) . '</span><span><b>' . esc_html( isset( $perk['title'] ) ? $perk['title'] : '' ) . '</b><br><span class="text-ink-3">' . esc_html( isset( $perk['desc'] ) ? $perk['desc'] : '' ) . '</span></span></li>';
+                echo '<li class="card card-hover"><span class="icon-sticker">' . wixnova_icon_svg( $icon, 26 ) . '</span><h3 class="cond wix-fs-7 wix-mt-6">' . esc_html( isset( $perk['title'] ) ? $perk['title'] : '' ) . '</h3><p class="text-ink-3 wix-mt-2">' . esc_html( isset( $perk['desc'] ) ? $perk['desc'] : '' ) . '</p></li>';
             }
             echo '</ul>';
         }
