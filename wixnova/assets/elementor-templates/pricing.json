@@ -1,0 +1,137 @@
+{
+  "version": "0.4",
+  "title": "Wixnova — Pricing",
+  "type": "page",
+  "content": [
+    {
+      "id": "6ier0v6",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "4p39jym",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "j5s6r04",
+              "elType": "widget",
+              "widgetType": "pricing_plans",
+              "settings": {
+                "label": "Pricing",
+                "line1": "Pick a plan.",
+                "line2": "Queue tickets. Ship.",
+                "source": "data",
+                "show_projects": "yes",
+                "show_tabs": "yes"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "3umpyo0",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "84wv98y",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "rast5j2",
+              "elType": "widget",
+              "widgetType": "comparison_table",
+              "settings": {
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "73aj0je",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#E8EBDD"
+      },
+      "elements": [
+        {
+          "id": "ci6vg2g",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "cu4yyj5",
+              "elType": "widget",
+              "widgetType": "process_steps",
+              "settings": {
+                "label": "The process",
+                "line1": "Onboarding to growth",
+                "line2": "in 5 steps.",
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "sof1gg2",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "yu58cep",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "4qvzfv8",
+              "elType": "widget",
+              "widgetType": "faq_chat",
+              "settings": {
+                "label": "FAQ",
+                "line1": "Got any",
+                "line2": "questions?",
+                "set": "general",
+                "first_open": "yes"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  }
+}

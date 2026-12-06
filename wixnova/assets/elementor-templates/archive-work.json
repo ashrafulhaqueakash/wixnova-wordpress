@@ -1,0 +1,72 @@
+{
+  "version": "0.4",
+  "title": "Wixnova Archive Work",
+  "type": "archive",
+  "content": [
+    {
+      "id": "vcbfcqn",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "t8f6kjk",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "sfqm9ri",
+              "elType": "widget",
+              "widgetType": "section_heading",
+              "settings": {
+                "label": "Client results",
+                "line1": "Results you",
+                "line2": "can measure.",
+                "align": "center"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "2043nvj",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "pzt3edk",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "0b58st4",
+              "elType": "widget",
+              "widgetType": "work_grid",
+              "settings": {
+                "source": "cpt",
+                "layout": "grid",
+                "count": 9,
+                "show_filters": "yes"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  }
+}

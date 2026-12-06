@@ -1,0 +1,198 @@
+{
+  "version": "0.4",
+  "title": "Wixnova — Get an Estimate",
+  "type": "page",
+  "content": [
+    {
+      "id": "6y39c2m",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "2cdxsef",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "rdw6et3",
+              "elType": "widget",
+              "widgetType": "section_heading",
+              "settings": {
+                "label": "Estimate",
+                "line1": "Build your",
+                "line2": "package.",
+                "lead": "Pick a plan, add what you need, and see the cost before you ever get on a call.",
+                "align": "center"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "fjwtzif",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "g9ysqjv",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "u46jd2g",
+              "elType": "widget",
+              "widgetType": "stats_countup",
+              "settings": {
+                "source": "manual",
+                "columns": 3,
+                "columns_tablet": 3,
+                "columns_mobile": 1,
+                "stats": [
+                  {
+                    "_id": "vf6lcp2",
+                    "value": 0,
+                    "suffix": "",
+                    "label": "Lock-in contracts"
+                  },
+                  {
+                    "_id": "277kxxs",
+                    "value": 48,
+                    "suffix": "h",
+                    "label": "Onboarding time"
+                  },
+                  {
+                    "_id": "y0vdvev",
+                    "value": 14,
+                    "suffix": "d",
+                    "label": "Notice to pause"
+                  }
+                ]
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "nv5moij",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "16xbxtl",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "t9yvi7f",
+              "elType": "widget",
+              "widgetType": "estimate_calculator",
+              "settings": {
+                "line1": "",
+                "line2": "",
+                "lead": ""
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "bugvjic",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "6xpyfxo",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "esg687c",
+              "elType": "widget",
+              "widgetType": "faq_chat",
+              "settings": {
+                "label": "FAQ",
+                "line1": "Before you",
+                "line2": "decide.",
+                "intro": "",
+                "set": "manual",
+                "first_open": "yes",
+                "items": [
+                  {
+                    "_id": "viyjklk",
+                    "q": "Is there a minimum contract length?",
+                    "a": "No. Every Wixnova plan is month-to-month with no lock-in contracts and no cancellation penalties. You can upgrade, pause, or cancel at any time. We earn your business every single month through results — not paperwork."
+                  },
+                  {
+                    "_id": "2c0xp2s",
+                    "q": "How quickly can you actually get started?",
+                    "a": "Extremely quickly. Once you select a plan, we initiate our onboarding process and have your dedicated account contact assigned, your current digital state audited, and your 30/60/90-day growth roadmap in place within 48 hours. Active work begins in the same week."
+                  },
+                  {
+                    "_id": "2o8pt4m",
+                    "q": "What makes Wixnova different from other agencies?",
+                    "a": "Three things: scope, accountability, and speed. Most agencies specialise in one or two areas and outsource the rest. Wixnova handles everything in-house — design, development, SEO, paid ads, content, and automation — under one monthly subscription with a single point of contact. No finger-pointing, no delays, no hidden costs."
+                  },
+                  {
+                    "_id": "x23sy67",
+                    "q": "What if I'm not happy with the work?",
+                    "a": "We operate with unlimited revisions within scope until you're completely satisfied. If something isn't right, we fix it — no arguments, no additional charges. Our 98% client satisfaction rate and month-to-month model means we're always incentivised to do great work, not just adequate work."
+                  },
+                  {
+                    "_id": "0kmiqd4",
+                    "q": "Do I need to provide content and copy?",
+                    "a": "No. On Growth plans and above, our team handles all copywriting, content creation, and creative production. We conduct a thorough onboarding to understand your brand voice and business goals — then we create everything. You simply review and approve."
+                  },
+                  {
+                    "_id": "x9g7hsf",
+                    "q": "How does billing and payment work?",
+                    "a": "Plans are billed monthly, in advance, via secure payment link. There are no setup fees, no hidden costs, and no surprises. Ad spend (for Meta or Google campaigns) is billed separately directly to your ad accounts — we manage the campaigns, you control the budget."
+                  },
+                  {
+                    "_id": "kr26j1f",
+                    "q": "Can I upgrade or change my plan later?",
+                    "a": "Absolutely. You can upgrade at any time and we'll immediately expand the scope of services. Downgrading is equally simple — just give us notice before your next billing date. We accommodate your business at every stage of growth."
+                  },
+                  {
+                    "_id": "o2wb0dz",
+                    "q": "What industries do you work with?",
+                    "a": "We've delivered results across 22+ industries including e-commerce, real estate, SaaS, healthcare, education, hospitality, fitness, legal, finance, and more. Our strategy-first approach means we learn your industry deeply before executing — not a one-size-fits-all template approach."
+                  }
+                ]
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  }
+}

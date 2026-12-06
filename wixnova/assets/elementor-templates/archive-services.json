@@ -1,0 +1,70 @@
+{
+  "version": "0.4",
+  "title": "Wixnova Archive Services",
+  "type": "archive",
+  "content": [
+    {
+      "id": "700eiue",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "9ifetz4",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "p5bx9x3",
+              "elType": "widget",
+              "widgetType": "section_heading",
+              "settings": {
+                "label": "Capabilities",
+                "line1": "14 services.",
+                "line2": "One engagement.",
+                "align": "center"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "tkkuow7",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "i16dh7j",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "237wi9l",
+              "elType": "widget",
+              "widgetType": "services_grid",
+              "settings": {
+                "source": "cpt",
+                "layout": "grid"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  }
+}

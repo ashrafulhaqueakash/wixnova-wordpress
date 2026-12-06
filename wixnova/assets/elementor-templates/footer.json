@@ -1,0 +1,79 @@
+{
+  "version": "0.4",
+  "title": "Wixnova Footer",
+  "type": "footer",
+  "content": [
+    {
+      "id": "w8vl34l",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "ewpgvic",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "4cyxqbw",
+              "elType": "widget",
+              "widgetType": "footer_cta",
+              "settings": {
+                "heading": "Your growth starts now. Not later.",
+                "text": "Join ambitious businesses that chose Wixnova to build, create, and grow. No lock-in contracts — just results.",
+                "primary_text": "Book free discovery call",
+                "primary_url": {
+                  "url": "/contact/"
+                },
+                "secondary_text": "View plans",
+                "secondary_url": {
+                  "url": "/pricing/"
+                },
+                "email": "hello@wixnova.com",
+                "footer_line": "A remote-first agency engineering bold brands across the universe of design, code & growth."
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "4qcmswd",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "mcut6z8",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "ie3csmc",
+              "elType": "widget",
+              "widgetType": "newsletter",
+              "settings": {
+                "title": "Monthly growth notes",
+                "placeholder": "you@company.com",
+                "button_label": "Subscribe"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  }
+}

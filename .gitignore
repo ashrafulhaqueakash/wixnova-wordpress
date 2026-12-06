@@ -1,0 +1,6 @@
+# Build artifacts — distributed via GitHub Releases, not the repo.
+*.zip
+# Local/dev artefacts
+__pycache__/
+*.pyc
+.DS_Store

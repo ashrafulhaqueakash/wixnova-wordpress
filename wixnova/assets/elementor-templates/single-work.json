@@ -1,0 +1,69 @@
+{
+  "version": "0.4",
+  "title": "Wixnova Single Work",
+  "type": "single",
+  "content": [
+    {
+      "id": "q2ns5mh",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "l57y9hq",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "xzurphb",
+              "elType": "widget",
+              "widgetType": "work_detail",
+              "settings": {},
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "lx6ohmi",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "we98stk",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "ie2l2fu",
+              "elType": "widget",
+              "widgetType": "button_talk",
+              "settings": {
+                "text": "Get results like this",
+                "url": {
+                  "url": "/contact/"
+                },
+                "variant": "",
+                "size": "lg"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  }
+}

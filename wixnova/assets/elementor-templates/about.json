@@ -1,0 +1,284 @@
+{
+  "version": "0.4",
+  "title": "Wixnova — About",
+  "type": "page",
+  "content": [
+    {
+      "id": "lklfyp5",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "wx1jp70",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "ktbcuds",
+              "elType": "widget",
+              "widgetType": "about_story",
+              "settings": {
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "t1q3tmy",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "3s8ke2w",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "jo3q3qa",
+              "elType": "widget",
+              "widgetType": "stats_countup",
+              "settings": {
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "owomqig",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "bzrad5s",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "4gpywss",
+              "elType": "widget",
+              "widgetType": "who_we_are",
+              "settings": {
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "x76rkq4",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "su0lmi8",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "ct2cxif",
+              "elType": "widget",
+              "widgetType": "principles",
+              "settings": {
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "8h3xqyx",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "z9xfzaq",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "svh3ejo",
+              "elType": "widget",
+              "widgetType": "team",
+              "settings": {
+                "label": "The people behind it",
+                "line1": "Meet the",
+                "line2": "leadership.",
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "ct5hgp8",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#E8EBDD"
+      },
+      "elements": [
+        {
+          "id": "e3t0hic",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "go4b9uo",
+              "elType": "widget",
+              "widgetType": "stack_industries",
+              "settings": {
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "n22pxgx",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "0g50rcx",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "iy3x80j",
+              "elType": "widget",
+              "widgetType": "reviews_stack",
+              "settings": {
+                "source": "data",
+                "show_rating": "yes"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "s361gh9",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "eir9uy7",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "8wdzrmh",
+              "elType": "widget",
+              "widgetType": "marquee",
+              "settings": {
+                "band1_phrases": [
+                  {
+                    "_id": "3fnbdvp",
+                    "phrase": "Design without limits"
+                  },
+                  {
+                    "_id": "ine9nno",
+                    "phrase": "Build"
+                  },
+                  {
+                    "_id": "vjarji8",
+                    "phrase": "Grow"
+                  },
+                  {
+                    "_id": "qlhbiaw",
+                    "phrase": "No lock-in"
+                  },
+                  {
+                    "_id": "publqdi",
+                    "phrase": "Onboard in 48h"
+                  }
+                ],
+                "band1_style": "lime",
+                "band1_reverse": "",
+                "band2_phrases": [
+                  {
+                    "_id": "07he42x",
+                    "phrase": "14 services"
+                  },
+                  {
+                    "_id": "6g26oc7",
+                    "phrase": "One seamless engagement"
+                  },
+                  {
+                    "_id": "t3bd4z1",
+                    "phrase": "Senior team only"
+                  },
+                  {
+                    "_id": "g52efuj",
+                    "phrase": "Compounding growth"
+                  }
+                ],
+                "band2_style": "ink",
+                "band2_reverse": "yes"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  }
+}

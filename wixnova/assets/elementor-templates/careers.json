@@ -1,0 +1,143 @@
+{
+  "version": "0.4",
+  "title": "Wixnova — Careers",
+  "type": "page",
+  "content": [
+    {
+      "id": "xj4efff",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "z0gu1uq",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "n12o0v3",
+              "elType": "widget",
+              "widgetType": "careers",
+              "settings": {
+                "source": "data",
+                "show_jobs": "yes"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "hs57tco",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "0rn6hw1",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "1gxi9d9",
+              "elType": "widget",
+              "widgetType": "marquee",
+              "settings": {
+                "band1_phrases": [
+                  {
+                    "_id": "9vh0w1d",
+                    "phrase": "Design without limits"
+                  },
+                  {
+                    "_id": "stwg6nj",
+                    "phrase": "Build"
+                  },
+                  {
+                    "_id": "4ogw9xh",
+                    "phrase": "Grow"
+                  },
+                  {
+                    "_id": "ro199br",
+                    "phrase": "No lock-in"
+                  },
+                  {
+                    "_id": "blrtvwa",
+                    "phrase": "Onboard in 48h"
+                  }
+                ],
+                "band1_style": "lime",
+                "band1_reverse": "",
+                "band2_phrases": [
+                  {
+                    "_id": "ljzejbf",
+                    "phrase": "14 services"
+                  },
+                  {
+                    "_id": "7ny03vk",
+                    "phrase": "One seamless engagement"
+                  },
+                  {
+                    "_id": "xtufdjk",
+                    "phrase": "Senior team only"
+                  },
+                  {
+                    "_id": "dfr2152",
+                    "phrase": "Compounding growth"
+                  }
+                ],
+                "band2_style": "ink",
+                "band2_reverse": "yes"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "liy8o69",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "qsuha51",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "zdantni",
+              "elType": "widget",
+              "widgetType": "button_talk",
+              "settings": {
+                "text": "Introduce yourself",
+                "url": {
+                  "url": "/contact/"
+                },
+                "variant": "lime",
+                "size": "lg"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  }
+}

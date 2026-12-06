@@ -1,0 +1,85 @@
+{
+  "version": "0.4",
+  "title": "Wixnova Header",
+  "type": "header",
+  "content": [
+    {
+      "id": "78669by",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "bqnj971",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": 25
+          },
+          "elements": [
+            {
+              "id": "s4i42af",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "WIXNOVA",
+                "header_size": "h2",
+                "align": "left"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "03eh58b",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50
+          },
+          "elements": [
+            {
+              "id": "hspthdp",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"text-align:center\"><a href=\"/services/\">Services</a> · <a href=\"/work/\">Results</a> · <a href=\"/pricing/\">Pricing</a> · <a href=\"/about/\">About</a> · <a href=\"/careers/\">Careers</a> · <a href=\"/contact/\">Contact</a></p>"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "p0lf7xe",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": 25
+          },
+          "elements": [
+            {
+              "id": "6pjs1aw",
+              "elType": "widget",
+              "widgetType": "button_talk",
+              "settings": {
+                "text": "Book a Call",
+                "url": {
+                  "url": "/contact/"
+                },
+                "variant": "",
+                "size": ""
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  }
+}

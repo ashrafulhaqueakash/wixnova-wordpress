@@ -1,0 +1,104 @@
+{
+  "version": "0.4",
+  "title": "Wixnova — Contact",
+  "type": "page",
+  "content": [
+    {
+      "id": "zbuk3xf",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "eu1z0sh",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "wezc1b3",
+              "elType": "widget",
+              "widgetType": "section_heading",
+              "settings": {
+                "label": "Contact",
+                "line1": "Let's talk",
+                "line2": "growth.",
+                "align": "center"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "6h76mww",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "ztvovke",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "1gp1z7f",
+              "elType": "widget",
+              "widgetType": "contact_form",
+              "settings": {
+                "title": "Send us a message",
+                "intro": "Prefer email? Fill this in and we’ll respond within 24 hours.",
+                "show_expect": "yes",
+                "button_text": "Send message"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "uj2e42t",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "jel532u",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "jpgjqml",
+              "elType": "widget",
+              "widgetType": "faq_chat",
+              "settings": {
+                "label": "FAQ",
+                "line1": "Got any",
+                "line2": "questions?",
+                "set": "contact",
+                "first_open": "yes"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  }
+}

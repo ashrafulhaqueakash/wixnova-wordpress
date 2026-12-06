@@ -1,0 +1,231 @@
+{
+  "version": "0.4",
+  "title": "Wixnova — Work",
+  "type": "page",
+  "content": [
+    {
+      "id": "r7sgmso",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "uh8lmn4",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "3rtqohm",
+              "elType": "widget",
+              "widgetType": "section_heading",
+              "settings": {
+                "label": "Client results",
+                "line1": "Results you",
+                "line2": "can measure.",
+                "align": "center"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "as442vl",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "cd9si5g",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "xlta8ir",
+              "elType": "widget",
+              "widgetType": "work_grid",
+              "settings": {
+                "label": "Client results",
+                "source": "data",
+                "layout": "case-feature",
+                "count": 9,
+                "show_filters": "yes"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "h90o7y2",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "edjjtfp",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "dq4hez5",
+              "elType": "widget",
+              "widgetType": "brand_interlude",
+              "settings": {
+                "line1": "ONE BRAND.",
+                "line2": "ALL SOLUTIONS.",
+                "outline": ""
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "eka024s",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "nqfkpl9",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "2t1tdgn",
+              "elType": "widget",
+              "widgetType": "reviews_stack",
+              "settings": {
+                "source": "data",
+                "show_rating": "yes"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "rjedkts",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "qm1h8oj",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "coss3eo",
+              "elType": "widget",
+              "widgetType": "video_quotes",
+              "settings": {
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "90foh3h",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "hbpkt9a",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "2h3tzr6",
+              "elType": "widget",
+              "widgetType": "marquee",
+              "settings": {
+                "band1_phrases": [
+                  {
+                    "_id": "852fc1u",
+                    "phrase": "Design without limits"
+                  },
+                  {
+                    "_id": "qbfobrc",
+                    "phrase": "Build"
+                  },
+                  {
+                    "_id": "l472rl1",
+                    "phrase": "Grow"
+                  },
+                  {
+                    "_id": "5f4w0vu",
+                    "phrase": "No lock-in"
+                  },
+                  {
+                    "_id": "gkv05sz",
+                    "phrase": "Onboard in 48h"
+                  }
+                ],
+                "band1_style": "lime",
+                "band1_reverse": "",
+                "band2_phrases": [
+                  {
+                    "_id": "9c3fuqu",
+                    "phrase": "14 services"
+                  },
+                  {
+                    "_id": "hz6a830",
+                    "phrase": "One seamless engagement"
+                  },
+                  {
+                    "_id": "dm7x52d",
+                    "phrase": "Senior team only"
+                  },
+                  {
+                    "_id": "nr9is25",
+                    "phrase": "Compounding growth"
+                  }
+                ],
+                "band2_style": "ink",
+                "band2_reverse": "yes"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  }
+}

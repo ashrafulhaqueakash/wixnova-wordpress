@@ -1,0 +1,612 @@
+{
+  "version": "0.4",
+  "title": "Wixnova — Home",
+  "type": "page",
+  "content": [
+    {
+      "id": "gwwqc38",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "rjnvgfy",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "hbrpoig",
+              "elType": "widget",
+              "widgetType": "hero_showreel",
+              "settings": {
+                "label": "Full-stack growth partner",
+                "line1": "Design without",
+                "line2": "limits.",
+                "lead": "From stunning websites and immersive brand identities to AI-powered marketing and paid advertising — Wixnova delivers scalable digital solutions engineered for compounding growth.",
+                "showreel_source": "data",
+                "primary_text": "Book a strategy call",
+                "primary_url": {
+                  "url": "/contact/"
+                },
+                "secondary_text": "See capabilities",
+                "secondary_url": {
+                  "url": "/services/"
+                },
+                "stickers": [
+                  {
+                    "_id": "8f1cbfn",
+                    "text": "Full-stack growth partner",
+                    "variant": "",
+                    "rotate": {
+                      "unit": "deg",
+                      "size": -7
+                    }
+                  },
+                  {
+                    "_id": "o6b9m80",
+                    "text": "14 services · 1 team",
+                    "variant": "lime",
+                    "rotate": {
+                      "unit": "deg",
+                      "size": 5
+                    }
+                  },
+                  {
+                    "_id": "o2rak1v",
+                    "text": "0 lock-in contracts",
+                    "variant": "",
+                    "rotate": {
+                      "unit": "deg",
+                      "size": -4
+                    }
+                  }
+                ]
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "yr3xkxw",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "ecosfog",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "hyf9sxm",
+              "elType": "widget",
+              "widgetType": "stats_countup",
+              "settings": {
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "au5bhxt",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "6mjxk87",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "nrek8pk",
+              "elType": "widget",
+              "widgetType": "marquee",
+              "settings": {
+                "band1_phrases": [
+                  {
+                    "_id": "3yr9oud",
+                    "phrase": "Design without limits"
+                  },
+                  {
+                    "_id": "ocuzren",
+                    "phrase": "Build"
+                  },
+                  {
+                    "_id": "un5z3jq",
+                    "phrase": "Grow"
+                  },
+                  {
+                    "_id": "ip98q1z",
+                    "phrase": "No lock-in"
+                  },
+                  {
+                    "_id": "xoi65fd",
+                    "phrase": "Onboard in 48h"
+                  }
+                ],
+                "band1_style": "lime",
+                "band1_reverse": "",
+                "band2_phrases": [
+                  {
+                    "_id": "hjk1eyy",
+                    "phrase": "14 services"
+                  },
+                  {
+                    "_id": "37q9ah8",
+                    "phrase": "One seamless engagement"
+                  },
+                  {
+                    "_id": "rvhs1k3",
+                    "phrase": "Senior team only"
+                  },
+                  {
+                    "_id": "aq6l6gt",
+                    "phrase": "Compounding growth"
+                  }
+                ],
+                "band2_style": "ink",
+                "band2_reverse": "yes"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "71n8mtz",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "8ii49kq",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "pdpff5e",
+              "elType": "widget",
+              "widgetType": "client_roster",
+              "settings": {
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "edoecve",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "evb9ooa",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "x272hpo",
+              "elType": "widget",
+              "widgetType": "who_we_are",
+              "settings": {
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "1w103dg",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "4p40mgg",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "6pr5n8i",
+              "elType": "widget",
+              "widgetType": "featured_services",
+              "settings": {
+                "label": "Capabilities",
+                "line1": "14 services.",
+                "line2": "One engagement.",
+                "source": "data",
+                "cta_text": "See all 14 services",
+                "cta_url": {
+                  "url": "/services/"
+                }
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "pe29gd8",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#E8EBDD"
+      },
+      "elements": [
+        {
+          "id": "82i1lr3",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "dzvgpmm",
+              "elType": "widget",
+              "widgetType": "process_steps",
+              "settings": {
+                "label": "The process",
+                "line1": "Onboarding to growth",
+                "line2": "in 5 steps.",
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "q3s195j",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "nzdkyay",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "afpk054",
+              "elType": "widget",
+              "widgetType": "comparison_table",
+              "settings": {
+                "label": "Why Wixnova",
+                "line1": "Wixnova vs.",
+                "line2": "the alternatives",
+                "lead": "See exactly why a Wixnova subscription outperforms hiring in-house, managing freelancers, or working with a traditional agency.",
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "6fleepz",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "dd467kd",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "msnd8du",
+              "elType": "widget",
+              "widgetType": "work_grid",
+              "settings": {
+                "label": "Client results",
+                "line1": "Results you",
+                "line2": "can measure.",
+                "source": "data",
+                "layout": "grid",
+                "count": 9,
+                "show_filters": "yes"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "t3uea3g",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "qnupqzi",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "hpcf07u",
+              "elType": "widget",
+              "widgetType": "brand_interlude",
+              "settings": {
+                "line1": "ONE BRAND.",
+                "line2": "ALL SOLUTIONS.",
+                "outline": ""
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "t7a9tgi",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "epxsk28",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "e8n6qiw",
+              "elType": "widget",
+              "widgetType": "principles",
+              "settings": {
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "df1rcav",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "nvnq65q",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "qhg9jrs",
+              "elType": "widget",
+              "widgetType": "reviews_stack",
+              "settings": {
+                "label": "Client reviews",
+                "line1": "Don't take",
+                "line2": "our word for it.",
+                "source": "data",
+                "show_rating": "yes"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "9j1ictx",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "ahej8cx",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "iqk2919",
+              "elType": "widget",
+              "widgetType": "video_quotes",
+              "settings": {
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "lv0prkg",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "0jpkl0b",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "cwnpgw9",
+              "elType": "widget",
+              "widgetType": "team",
+              "settings": {
+                "label": "The people behind it",
+                "line1": "Meet the",
+                "line2": "leadership.",
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "rerw6z8",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "toobmzv",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "yc4om3w",
+              "elType": "widget",
+              "widgetType": "stack_industries",
+              "settings": {
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "ymqc1a7",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "g1wu16h",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "vbhqlqc",
+              "elType": "widget",
+              "widgetType": "pricing_plans",
+              "settings": {
+                "label": "Pricing",
+                "line1": "Flat-monthly plans.",
+                "line2": "No surprises.",
+                "source": "data",
+                "show_projects": "",
+                "show_tabs": ""
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "s9im0yl",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "ht6t0uz",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "8mx1evu",
+              "elType": "widget",
+              "widgetType": "faq_chat",
+              "settings": {
+                "label": "FAQ",
+                "line1": "Got any",
+                "line2": "questions?",
+                "intro": "Straight answers to the things every smart buyer wants to know. Can’t find yours? We’ll reply within a few hours.",
+                "set": "general",
+                "first_open": "yes"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  }
+}

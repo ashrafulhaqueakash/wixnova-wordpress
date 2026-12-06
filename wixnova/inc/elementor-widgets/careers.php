@@ -1,0 +1,242 @@
+<?php
+/** Wixnova Careers — headline, beliefs, perks, hiring steps and open roles. @package Wixnova */
+if ( ! defined( 'ABSPATH' ) ) { exit; }
+require_once __DIR__ . '/base.php';
+class Wixnova_Widget_careers extends Wixnova_Widget_Base {
+    public function get_name() { return 'careers'; }
+    public function get_title() { return __( 'Wixnova Careers', 'wixnova' ); }
+    public function get_keywords() { return array( 'careers', 'jobs', 'hiring', 'perks', 'team' ); }
+    protected function register_controls() {
+        $this->start_controls_section( 'content_section', array(
+            'label' => __( 'Content', 'wixnova' ),
+        ) );
+        $this->label_control( 'Careers' );
+        $this->add_control( 'line1', array(
+            'label' => __( 'Headline line 1', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::TEXT,
+            'default' => "Build work you'll",
+        ) );
+        $this->add_control( 'line2', array(
+            'label' => __( 'Headline line 2', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::TEXT,
+            'default' => 'brag about for years.',
+        ) );
+        $this->add_control( 'intro', array(
+            'label' => __( 'Intro', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::TEXTAREA,
+            'default' => "We're a small studio of designers, engineers, and storytellers shipping uncommonly good digital products. No layers, no theater — just craft, kindness, and momentum.",
+        ) );
+        /* v2.0.19: the hero (label + headline + intro) was hard left-aligned
+           while every other page hero is centered — now an Alignment
+           control, default Center, like Section Heading. The class (not
+           a selector) carries it, so the lead block is margin-centred
+           too when centered — see .wix-careers-hero in style.css. */
+        $this->add_control( 'hero_align', array(
+            'label' => __( 'Hero alignment', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::CHOOSE,
+            'options' => array(
+                'left'   => array( 'title' => __( 'Left', 'wixnova' ), 'icon' => 'eicon-text-align-left' ),
+                'center' => array( 'title' => __( 'Center', 'wixnova' ), 'icon' => 'eicon-text-align-center' ),
+                'right'  => array( 'title' => __( 'Right', 'wixnova' ), 'icon' => 'eicon-text-align-right' ),
+            ),
+            'default' => 'center',
+        ) );
+        $this->source_control();
+        $this->add_control( 'show_jobs', array(
+            'label' => __( 'Show open roles (job CPT)', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::SWITCHER,
+            'label_on' => __( 'Show', 'wixnova' ),
+            'label_off' => __( 'Hide', 'wixnova' ),
+            'return_value' => 'yes',
+            'default' => 'yes',
+        ) );
+        $belief_repeater = new \Elementor\Repeater();
+        $belief_repeater->add_control( 'title', array(
+            'label' => __( 'Belief', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::TEXT,
+            'default' => 'Taste over trend',
+        ) );
+        $belief_repeater->add_control( 'desc', array(
+            'label' => __( 'Description', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::TEXTAREA,
+            'default' => 'We chase craft, not algorithms. Every pixel, transition, and line of copy earns its place.',
+        ) );
+        $this->add_control( 'beliefs', array(
+            'label' => __( 'Beliefs (manual)', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::REPEATER,
+            'fields' => $belief_repeater->get_controls(),
+            'default' => array(
+                array( 'title' => 'Taste over trend', 'desc' => 'We chase craft, not algorithms. Every pixel, transition, and line of copy earns its place.' ),
+                array( 'title' => 'Care, loudly', 'desc' => "We care about each other, about the work, and about the people who'll use what we build." ),
+                array( 'title' => 'Ship, then sharpen', 'desc' => 'Momentum beats perfection. We ship the smallest brilliant thing, then keep refining it.' ),
+                array( 'title' => 'Quietly ambitious', 'desc' => 'No big egos, just big standards. We let the work speak for the studio.' ),
+            ),
+            'title_field' => '{{{ title }}}',
+            'condition' => array( 'source' => 'manual' ),
+        ) );
+        $perk_repeater = new \Elementor\Repeater();
+        $perk_repeater->add_control( 'icon', array(
+            'label' => __( 'Icon', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::SELECT,
+            'options' => array(
+                'globe' => __( 'Globe', 'wixnova' ),
+                'coin' => __( 'Coin', 'wixnova' ),
+                'heart' => __( 'Heart', 'wixnova' ),
+                'book' => __( 'Book', 'wixnova' ),
+                'clock' => __( 'Clock', 'wixnova' ),
+                'star' => __( 'Star', 'wixnova' ),
+            ),
+            'default' => 'globe',
+        ) );
+        $perk_repeater->add_control( 'title', array(
+            'label' => __( 'Perk', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::TEXT,
+            'default' => 'Remote first',
+        ) );
+        $perk_repeater->add_control( 'desc', array(
+            'label' => __( 'Description', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::TEXTAREA,
+            'default' => 'Work from anywhere. Quarterly offsites in places worth flying for.',
+        ) );
+        $this->add_control( 'perks', array(
+            'label' => __( 'Perks (manual)', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::REPEATER,
+            'fields' => $perk_repeater->get_controls(),
+            'default' => array(
+                array( 'icon' => 'globe', 'title' => 'Remote first', 'desc' => 'Work from anywhere. Quarterly offsites in places worth flying for.' ),
+                array( 'icon' => 'coin', 'title' => 'Honest pay', 'desc' => 'Transparent bands, equity in the studio, profit share at year-end.' ),
+                array( 'icon' => 'heart', 'title' => 'Full health cover', 'desc' => 'Medical, dental, mental health, and an annual wellness stipend.' ),
+                array( 'icon' => 'book', 'title' => 'Learn budget', 'desc' => '$2.5k a year for courses, conferences, books, or that fancy course.' ),
+                array( 'icon' => 'clock', 'title' => 'Real time off', 'desc' => 'Unlimited PTO with a 25-day minimum. We actually mean it.' ),
+                array( 'icon' => 'star', 'title' => 'Home-office stipend', 'desc' => 'Desk, chair, display, the works. Replaceable every 3 years.' ),
+            ),
+            'title_field' => '{{{ title }}}',
+            'condition' => array( 'source' => 'manual' ),
+        ) );
+        $hiring_repeater = new \Elementor\Repeater();
+        $hiring_repeater->add_control( 'title', array(
+            'label' => __( 'Step', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::TEXT,
+            'default' => 'Intro chat',
+        ) );
+        $hiring_repeater->add_control( 'desc', array(
+            'label' => __( 'Description', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::TEXTAREA,
+            'default' => 'A 30-min conversation with the founding team. Mutual curiosity, no trick questions.',
+        ) );
+        $this->add_control( 'hiring', array(
+            'label' => __( 'Hiring steps (manual)', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::REPEATER,
+            'fields' => $hiring_repeater->get_controls(),
+            'default' => array(
+                array( 'title' => 'Intro chat', 'desc' => 'A 30-min conversation with the founding team. Mutual curiosity, no trick questions.' ),
+                array( 'title' => 'Craft review', 'desc' => 'We walk through your portfolio or a small paid exercise. Real work, no whiteboards.' ),
+                array( 'title' => 'Team hang', 'desc' => 'Meet 3–4 future teammates over a relaxed call. Ask us anything.' ),
+                array( 'title' => 'Offer & onboard', 'desc' => 'Decision within a week. A 30-day onboarding plan with a buddy.' ),
+            ),
+            'title_field' => '{{{ title }}}',
+            'condition' => array( 'source' => 'manual' ),
+        ) );
+        $this->end_controls_section();
+        $this->motion_controls();
+        $this->wixnova_layout_controls( 4 );
+        $this->style_controls();
+        $this->wixnova_common_style_controls();
+    }
+    protected function render() {
+        $settings = $this->get_settings_for_display();
+        $source = isset( $settings['source'] ) ? $settings['source'] : 'data';
+        $careers = wixnova_data_get( 'careers', array() );
+        if ( 'data' === $source && $careers ) {
+            $line1 = isset( $careers['headline'][0] ) ? $careers['headline'][0] : ( isset( $settings['line1'] ) ? $settings['line1'] : '' );
+            $line2 = isset( $careers['headline'][1] ) ? $careers['headline'][1] : ( isset( $settings['line2'] ) ? $settings['line2'] : '' );
+            $intro = isset( $careers['intro'] ) ? $careers['intro'] : '';
+            $stats = isset( $careers['stats'] ) ? $careers['stats'] : array();
+            $beliefs = isset( $careers['beliefs'] ) ? $careers['beliefs'] : array();
+            $perks = isset( $careers['perks'] ) ? $careers['perks'] : array();
+            $hiring = isset( $careers['hiring'] ) ? $careers['hiring'] : array();
+        } else {
+            $line1 = isset( $settings['line1'] ) ? $settings['line1'] : '';
+            $line2 = isset( $settings['line2'] ) ? $settings['line2'] : '';
+            $intro = isset( $settings['intro'] ) ? $settings['intro'] : '';
+            $stats = isset( $careers['stats'] ) ? $careers['stats'] : array();
+            $beliefs = isset( $settings['beliefs'] ) ? $settings['beliefs'] : array();
+            $perks = isset( $settings['perks'] ) ? $settings['perks'] : array();
+            $hiring = isset( $settings['hiring'] ) ? $settings['hiring'] : array();
+        }
+        echo '<div class="wixnova-widget"' . $this->wixnova_motion_attr( $settings ) . '>';
+        $hero_align = isset( $settings['hero_align'] ) && in_array( $settings['hero_align'], array( 'left', 'center', 'right' ), true ) ? $settings['hero_align'] : 'center';
+        echo '<div class="wix-careers-hero wix-' . esc_attr( $hero_align ) . '">';
+        $this->render_label( $settings );
+        echo '<h2 class="cond text-giant wix-mt-5"' . $this->wixnova_split_attr( $settings ) . '>' . esc_html( $line1 ) . '<br><span class="text-lime-700">' . esc_html( $line2 ) . '</span></h2>';
+        if ( '' !== $intro ) {
+            echo '<p class="lead wix-mt-6 wix-max-w-192">' . esc_html( $intro ) . '</p>';
+        }
+        echo '</div>';
+        if ( $stats ) {
+            echo '<div class="' . $this->wixnova_grid_classes( $settings, 4 ) . ' wix-mt-10"' . $this->wixnova_stagger_attr( $settings ) . '>';
+            foreach ( $stats as $s ) {
+                $value = isset( $s['text'] ) ? $s['text'] : ( ( isset( $s['value'] ) ? $s['value'] : '' ) . ( isset( $s['suffix'] ) ? $s['suffix'] : '' ) );
+                /* v2.0.10: wix-mt-2 — source careers stats: <dt class="mt-2">. */
+                echo '<div class="card wix-center"><p class="cond wix-fs-10">' . esc_html( $value ) . '</p><p class="text-ink-3 wix-fs-35 wix-mt-2">' . esc_html( isset( $s['label'] ) ? $s['label'] : '' ) . '</p></div>';
+            }
+            echo '</div>';
+        }
+        if ( $beliefs ) {
+            echo '<h3 class="cond wix-fs-8 wix-mt-16">What we believe</h3><div class="' . $this->wixnova_grid_classes( $settings, 2 ) . ' wix-mt-6">';
+            foreach ( $beliefs as $b ) {
+                echo '<article class="card"><h4 class="cond wix-fs-6">' . esc_html( isset( $b['title'] ) ? $b['title'] : '' ) . '</h4><p class="text-ink-3 wix-mt-2">' . esc_html( isset( $b['desc'] ) ? $b['desc'] : '' ) . '</p></article>';
+            }
+            echo '</div>';
+        }
+        if ( $perks ) {
+            echo '<h3 class="cond wix-fs-8 wix-mt-16">Perks</h3><ul class="check-list wix-grid wix-cols-2 wix-mt-6">';
+            foreach ( $perks as $perk ) {
+                $icon = isset( $perk['icon'] ) ? $perk['icon'] : 'star';
+                echo '<li class="wix-d-flex wix-gap-4 wix-items-start wix-mb-5"><span class="icon-sticker wix-shrink-0">' . wixnova_icon_svg( $icon, 22 ) . '</span><span><b>' . esc_html( isset( $perk['title'] ) ? $perk['title'] : '' ) . '</b><br><span class="text-ink-3">' . esc_html( isset( $perk['desc'] ) ? $perk['desc'] : '' ) . '</span></span></li>';
+            }
+            echo '</ul>';
+        }
+        if ( $hiring ) {
+            echo '<h3 class="cond wix-fs-8 wix-mt-16">How hiring works</h3><ol class="wix-mt-6 wix-list-none wix-p-0 wix-d-grid wix-gap-4">';
+            foreach ( $hiring as $i => $step ) {
+                echo '<li class="card wix-d-flex wix-gap-5 wix-items-start"><span class="cond wix-fs-8 wix-c-lime700">0' . intval( $i + 1 ) . '</span><span><b class="wix-font-display wix-fs-45">' . esc_html( isset( $step['title'] ) ? $step['title'] : '' ) . '</b><br><span class="text-ink-3">' . esc_html( isset( $step['desc'] ) ? $step['desc'] : '' ) . '</span></span></li>';
+            }
+            echo '</ol>';
+        }
+        if ( 'yes' === $settings['show_jobs'] ) {
+            echo '<h3 class="cond wix-fs-8 wix-mt-16">Open roles</h3>';
+            $jobs = get_posts( array( 'post_type' => 'job', 'numberposts' => -1, 'orderby' => 'menu_order', 'order' => 'ASC', 'post_status' => 'publish' ) );
+            if ( $jobs ) {
+                echo '<div class="wix-mt-6 wix-d-grid wix-gap-4">';
+                foreach ( $jobs as $job ) {
+                    /* v2.0.15: structured details on the card — location,
+                       type and salary when the role has them — plus the
+                       live site's "(Demo content)" mark on seeded roles. */
+                    $job_meta = array();
+                    $job_location = get_post_meta( $job->ID, '_wixnova_job_location', true );
+                    $job_type = get_post_meta( $job->ID, '_wixnova_job_type', true );
+                    $job_salary = get_post_meta( $job->ID, '_wixnova_job_salary', true );
+                    if ( $job_location ) { $job_meta[] = $job_location; }
+                    if ( $job_type ) { $job_meta[] = $job_type; }
+                    if ( $job_salary ) { $job_meta[] = $job_salary; }
+                    $job_demo = get_post_meta( $job->ID, '_wixnova_job_demo', true );
+                    echo '<article class="card wix-d-flex wix-flex-wrap wix-justify-between wix-gap-4 wix-items-center"><div><h4 class="cond wix-fs-6">' . esc_html( $job->post_title ) . ( $job_demo ? ' <span class="sticker" style="--r:2deg">' . esc_html__( 'Demo content', 'wixnova' ) . '</span>' : '' ) . '</h4>';
+                    if ( $job_meta ) { echo '<p class="text-ink-3 wix-fs-35 wix-mt-1">' . esc_html( implode( ' · ', $job_meta ) ) . '</p>'; }
+                    echo '<p class="text-ink-3 wix-fs-35 wix-mt-1">' . esc_html( wp_trim_words( $job->post_content, 18 ) ) . '</p></div>';
+                    wixnova_talk_button( __( 'View role', 'wixnova' ), get_permalink( $job->ID ) );
+                    echo '</article>';
+                }
+                echo '</div>';
+            } else {
+                $site = wixnova_data_get( 'site', array() );
+                $email = isset( $site['email'] ) ? $site['email'] : 'hello@wixnova.com';
+                echo '<p class="text-ink-3 wix-mt-6 wix-max-w-168">No open role is listed right now — but we are always happy to hear from exceptional people. Send a general application to <a href="mailto:' . esc_attr( $email ) . '">' . esc_html( $email ) . '</a> and tell us what you would love to build here.</p>';
+            }
+        }
+        echo '</div>';
+    }
+    protected function content_template() {
+        $this->wixnova_preview_template();
+    }
+}

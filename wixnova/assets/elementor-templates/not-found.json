@@ -1,0 +1,74 @@
+{
+  "version": "0.4",
+  "title": "Wixnova 404",
+  "type": "error-404",
+  "content": [
+    {
+      "id": "2pjgdsy",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "9gup3hr",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "uuwzix6",
+              "elType": "widget",
+              "widgetType": "section_heading",
+              "settings": {
+                "label": "404 — Not found",
+                "line1": "Lost in",
+                "line2": "the lime.",
+                "align": "center"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "fz63pnw",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "5635t5b",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "0pkuumk",
+              "elType": "widget",
+              "widgetType": "button_talk",
+              "settings": {
+                "text": "Back home",
+                "url": {
+                  "url": "/"
+                },
+                "variant": "",
+                "size": "lg"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  }
+}

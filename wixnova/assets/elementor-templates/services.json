@@ -1,0 +1,327 @@
+{
+  "version": "0.4",
+  "title": "Wixnova — Services",
+  "type": "page",
+  "content": [
+    {
+      "id": "4kfs6vf",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "1u322n6",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "tz9atsn",
+              "elType": "widget",
+              "widgetType": "section_heading",
+              "settings": {
+                "label": "Capabilities",
+                "line1": "14 services.",
+                "line2": "One engagement.",
+                "align": "center"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "5zpjag1",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "p4e30my",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "ptomjbc",
+              "elType": "widget",
+              "widgetType": "services_grid",
+              "settings": {
+                "source": "data",
+                "layout": "grid"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "26192k4",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#E8EBDD"
+      },
+      "elements": [
+        {
+          "id": "h3i379u",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "ol73d9p",
+              "elType": "widget",
+              "widgetType": "process_steps",
+              "settings": {
+                "label": "The process",
+                "line1": "Onboarding to growth",
+                "line2": "in 5 steps.",
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "u8fijoy",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "r2esprv",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "2qpr75p",
+              "elType": "widget",
+              "widgetType": "stack_industries",
+              "settings": {
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "y4awty0",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "30dn0yb",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "jne00v8",
+              "elType": "widget",
+              "widgetType": "team",
+              "settings": {
+                "label": "The people behind it",
+                "line1": "Meet the",
+                "line2": "leadership.",
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "i8bzbf1",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "5byvzk3",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "88o5or1",
+              "elType": "widget",
+              "widgetType": "comparison_table",
+              "settings": {
+                "source": "data"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "qf4b8dw",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "n3uvyr0",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "i3ldqyu",
+              "elType": "widget",
+              "widgetType": "pricing_plans",
+              "settings": {
+                "label": "Pricing",
+                "line1": "Flat-monthly plans.",
+                "line2": "No surprises.",
+                "source": "data",
+                "show_projects": "yes",
+                "show_tabs": "yes"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "qxkhktg",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "jpi4hn3",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "oecbpmb",
+              "elType": "widget",
+              "widgetType": "faq_chat",
+              "settings": {
+                "label": "FAQ",
+                "line1": "Got any",
+                "line2": "questions?",
+                "set": "services",
+                "first_open": "yes"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "97w19vw",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "sozptx4",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "btyzmep",
+              "elType": "widget",
+              "widgetType": "marquee",
+              "settings": {
+                "band1_phrases": [
+                  {
+                    "_id": "gthcw81",
+                    "phrase": "Design without limits"
+                  },
+                  {
+                    "_id": "xe6va05",
+                    "phrase": "Build"
+                  },
+                  {
+                    "_id": "g1x3j1l",
+                    "phrase": "Grow"
+                  },
+                  {
+                    "_id": "7r8431r",
+                    "phrase": "No lock-in"
+                  },
+                  {
+                    "_id": "upfr2p3",
+                    "phrase": "Onboard in 48h"
+                  }
+                ],
+                "band1_style": "lime",
+                "band1_reverse": "",
+                "band2_phrases": [
+                  {
+                    "_id": "yvb5ul5",
+                    "phrase": "14 services"
+                  },
+                  {
+                    "_id": "nwqvrr9",
+                    "phrase": "One seamless engagement"
+                  },
+                  {
+                    "_id": "a7mfp05",
+                    "phrase": "Senior team only"
+                  },
+                  {
+                    "_id": "9p452bf",
+                    "phrase": "Compounding growth"
+                  }
+                ],
+                "band2_style": "ink",
+                "band2_reverse": "yes"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "version": "0.4",
+  "title": "Wixnova Single Service",
+  "type": "single",
+  "content": [
+    {
+      "id": "rf1f1l8",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "yvl55x7",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "vrhx1z2",
+              "elType": "widget",
+              "widgetType": "service_detail",
+              "settings": {
+                "service_id": "current"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "w1rdezx",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "21k2w2c",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "sugfust",
+              "elType": "widget",
+              "widgetType": "faq_chat",
+              "settings": {
+                "label": "FAQ",
+                "line1": "Got any",
+                "line2": "questions?",
+                "set": "services",
+                "first_open": "yes"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "2xx2ei7",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "epxxycj",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "6kbj2ci",
+              "elType": "widget",
+              "widgetType": "button_talk",
+              "settings": {
+                "text": "Start with this service",
+                "url": {
+                  "url": "/contact/"
+                },
+                "variant": "lime",
+                "size": "lg"
+              },
+              "elements": []
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  }
+}
