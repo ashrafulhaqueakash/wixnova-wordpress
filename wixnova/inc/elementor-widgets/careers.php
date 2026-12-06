@@ -50,6 +50,30 @@ class Wixnova_Widget_careers extends Wixnova_Widget_Base {
             'return_value' => 'yes',
             'default' => 'yes',
         ) );
+        /* v2.0.21: beliefs heading controls — the source beliefs section
+           has a SectionHead (label + giant two-line heading) and a lead
+           paragraph, not the bare "What we believe" h3 the old render
+           printed. */
+        $this->add_control( 'beliefs_label', array(
+            'label' => __( 'Beliefs label', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::TEXT,
+            'default' => 'What we stand for',
+        ) );
+        $this->add_control( 'beliefs_line1', array(
+            'label' => __( 'Beliefs headline line 1', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::TEXT,
+            'default' => 'Four beliefs',
+        ) );
+        $this->add_control( 'beliefs_line2', array(
+            'label' => __( 'Beliefs headline line 2 (lime)', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::TEXT,
+            'default' => 'behind every project.',
+        ) );
+        $this->add_control( 'beliefs_lead', array(
+            'label' => __( 'Beliefs intro', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::TEXTAREA,
+            'default' => "They're not posters on a wall. They're how we hire, how we critique work, and how we treat each other on a hard Tuesday.",
+        ) );
         $belief_repeater = new \Elementor\Repeater();
         $belief_repeater->add_control( 'title', array(
             'label' => __( 'Belief', 'wixnova' ),
@@ -132,6 +156,28 @@ class Wixnova_Widget_careers extends Wixnova_Widget_Base {
             'title_field' => '{{{ title }}}',
             'condition' => array( 'source' => 'manual' ),
         ) );
+        /* v2.0.21: hiring heading controls — same SectionHead pattern as
+           beliefs/perks (label + giant two-line heading + lead). */
+        $this->add_control( 'hiring_label', array(
+            'label' => __( 'Hiring label', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::TEXT,
+            'default' => 'How we hire',
+        ) );
+        $this->add_control( 'hiring_line1', array(
+            'label' => __( 'Hiring headline line 1', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::TEXT,
+            'default' => 'Four steps.',
+        ) );
+        $this->add_control( 'hiring_line2', array(
+            'label' => __( 'Hiring headline line 2 (lime)', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::TEXT,
+            'default' => 'Two weeks. No theatre.',
+        ) );
+        $this->add_control( 'hiring_lead', array(
+            'label' => __( 'Hiring intro', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::TEXTAREA,
+            'default' => 'Most candidates go from "hello" to "offer" in under fourteen days, and we pay for any take-home work.',
+        ) );
         $hiring_repeater = new \Elementor\Repeater();
         $hiring_repeater->add_control( 'title', array(
             'label' => __( 'Step', 'wixnova' ),
@@ -174,6 +220,35 @@ class Wixnova_Widget_careers extends Wixnova_Widget_Base {
             'options' => array( '1' => '1', '2' => '2', '3' => '3', '4' => '4' ),
             'desktop_default' => '3',
             'tablet_default'  => '2',
+            'mobile_default'  => '1',
+        ) );
+        $this->end_controls_section();
+        /* v2.0.21: beliefs + hiring grids have their OWN columns controls.
+           Source: beliefs 4-across on desktop (lg:grid-cols-4), 2 on
+           tablet; hiring 4-across from tablet up (md:grid-cols-4). */
+        $this->start_controls_section( 'beliefs_layout_section', array(
+            'label' => __( 'Beliefs layout', 'wixnova' ),
+            'tab'   => \Elementor\Controls_Manager::TAB_LAYOUT,
+        ) );
+        $this->add_responsive_control( 'belief_columns', array(
+            'label' => __( 'Belief columns', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::SELECT,
+            'options' => array( '1' => '1', '2' => '2', '3' => '3', '4' => '4' ),
+            'desktop_default' => '4',
+            'tablet_default'  => '2',
+            'mobile_default'  => '1',
+        ) );
+        $this->end_controls_section();
+        $this->start_controls_section( 'hiring_layout_section', array(
+            'label' => __( 'Hiring layout', 'wixnova' ),
+            'tab'   => \Elementor\Controls_Manager::TAB_LAYOUT,
+        ) );
+        $this->add_responsive_control( 'hiring_columns', array(
+            'label' => __( 'Hiring columns', 'wixnova' ),
+            'type' => \Elementor\Controls_Manager::SELECT,
+            'options' => array( '1' => '1', '2' => '2', '3' => '3', '4' => '4' ),
+            'desktop_default' => '4',
+            'tablet_default'  => '4',
             'mobile_default'  => '1',
         ) );
         $this->end_controls_section();
@@ -220,9 +295,27 @@ class Wixnova_Widget_careers extends Wixnova_Widget_Base {
             echo '</div>';
         }
         if ( $beliefs ) {
-            echo '<h3 class="cond wix-fs-8 wix-mt-16">What we believe</h3><div class="' . $this->wixnova_grid_classes( $settings, 2 ) . ' wix-mt-6">';
-            foreach ( $beliefs as $b ) {
-                echo '<article class="card"><h4 class="cond wix-fs-6">' . esc_html( isset( $b['title'] ) ? $b['title'] : '' ) . '</h4><p class="text-ink-3 wix-mt-2">' . esc_html( isset( $b['desc'] ) ? $b['desc'] : '' ) . '</p></article>';
+            /* v2.0.21: source-faithful beliefs — SectionHead (label + giant
+               two-line heading) + lead, over a 4-col card grid with big
+               lime-700 numbers; the 3rd card is lime, as in the source.
+               The old render was a bare h3 over a 2-col grid of
+               numberless cards. */
+            $beliefs_label = isset( $settings['beliefs_label'] ) ? $settings['beliefs_label'] : 'What we stand for';
+            $beliefs_line1 = isset( $settings['beliefs_line1'] ) ? $settings['beliefs_line1'] : 'Four beliefs';
+            $beliefs_line2 = isset( $settings['beliefs_line2'] ) ? $settings['beliefs_line2'] : 'behind every project.';
+            $beliefs_lead = isset( $settings['beliefs_lead'] ) ? $settings['beliefs_lead'] : "They're not posters on a wall. They're how we hire, how we critique work, and how we treat each other on a hard Tuesday.";
+            echo '<div class="wix-mt-16">';
+            if ( '' !== $beliefs_label ) {
+                echo '<p class="label">' . esc_html( $beliefs_label ) . '</p>';
+            }
+            echo '<h2 class="cond text-giant wix-mt-5"' . $this->wixnova_split_attr( $settings ) . '>' . esc_html( $beliefs_line1 ) . '<br><span class="text-lime-700">' . esc_html( $beliefs_line2 ) . '</span></h2>';
+            if ( '' !== $beliefs_lead ) {
+                echo '<p class="lead wix-mt-6 wix-max-w-168">' . esc_html( $beliefs_lead ) . '</p>';
+            }
+            echo '</div>';
+            echo '<div class="' . $this->wixnova_grid_classes( $settings, 4, 2, 1, 'belief_columns' ) . ' wix-mt-16"' . $this->wixnova_stagger_attr( $settings ) . '>';
+            foreach ( $beliefs as $i => $b ) {
+                echo '<article class="card card-hover' . ( 2 === $i ? ' bg-lime' : '' ) . '"><span class="cond wix-fs-12 text-lime-700">0' . intval( $i + 1 ) . '</span><h3 class="cond wix-fs-7 wix-mt-3">' . esc_html( isset( $b['title'] ) ? $b['title'] : '' ) . '</h3><p class="text-ink-3 wix-mt-2">' . esc_html( isset( $b['desc'] ) ? $b['desc'] : '' ) . '</p></article>';
             }
             echo '</div>';
         }
@@ -241,7 +334,7 @@ class Wixnova_Widget_careers extends Wixnova_Widget_Base {
                 echo '<p class="label">' . esc_html( $perks_label ) . '</p>';
             }
             echo '<h2 class="cond text-giant wix-mt-5"' . $this->wixnova_split_attr( $settings ) . '>' . esc_html( $perks_line1 ) . '<br><span class="text-lime-700">' . esc_html( $perks_line2 ) . '</span></h2></div>';
-            echo '<ul class="' . $this->wixnova_grid_classes( $settings, 3, 2, 1, 'perk_columns' ) . ' wix-list-none wix-p-0 wix-mt-10"' . $this->wixnova_stagger_attr( $settings ) . '>';
+            echo '<ul class="' . $this->wixnova_grid_classes( $settings, 3, 2, 1, 'perk_columns' ) . ' wix-list-none wix-p-0 wix-mt-16"' . $this->wixnova_stagger_attr( $settings ) . '>';
             foreach ( $perks as $perk ) {
                 $icon = isset( $perk['icon'] ) ? $perk['icon'] : 'star';
                 echo '<li class="card card-hover"><span class="icon-sticker">' . wixnova_icon_svg( $icon, 26 ) . '</span><h3 class="cond wix-fs-7 wix-mt-6">' . esc_html( isset( $perk['title'] ) ? $perk['title'] : '' ) . '</h3><p class="text-ink-3 wix-mt-2">' . esc_html( isset( $perk['desc'] ) ? $perk['desc'] : '' ) . '</p></li>';
@@ -249,9 +342,27 @@ class Wixnova_Widget_careers extends Wixnova_Widget_Base {
             echo '</ul>';
         }
         if ( $hiring ) {
-            echo '<h3 class="cond wix-fs-8 wix-mt-16">How hiring works</h3><ol class="wix-mt-6 wix-list-none wix-p-0 wix-d-grid wix-gap-4">';
+            /* v2.0.21: source-faithful hiring — SectionHead + lead, over a
+               4-col card grid with giant outlined step numbers (the
+               theme's .wix-num: lime fill, ink stroke; solid ink on the
+               lime 4th card). The old render was a bare h3 over a
+               single-column list of flex rows with small numbers. */
+            $hiring_label = isset( $settings['hiring_label'] ) ? $settings['hiring_label'] : 'How we hire';
+            $hiring_line1 = isset( $settings['hiring_line1'] ) ? $settings['hiring_line1'] : 'Four steps.';
+            $hiring_line2 = isset( $settings['hiring_line2'] ) ? $settings['hiring_line2'] : 'Two weeks. No theatre.';
+            $hiring_lead = isset( $settings['hiring_lead'] ) ? $settings['hiring_lead'] : 'Most candidates go from "hello" to "offer" in under fourteen days, and we pay for any take-home work.';
+            echo '<div class="wix-mt-16">';
+            if ( '' !== $hiring_label ) {
+                echo '<p class="label">' . esc_html( $hiring_label ) . '</p>';
+            }
+            echo '<h2 class="cond text-giant wix-mt-5"' . $this->wixnova_split_attr( $settings ) . '>' . esc_html( $hiring_line1 ) . '<br><span class="text-lime-700">' . esc_html( $hiring_line2 ) . '</span></h2>';
+            if ( '' !== $hiring_lead ) {
+                echo '<p class="lead wix-mt-6 wix-max-w-168">' . esc_html( $hiring_lead ) . '</p>';
+            }
+            echo '</div>';
+            echo '<ol class="' . $this->wixnova_grid_classes( $settings, 4, 4, 1, 'hiring_columns' ) . ' wix-list-none wix-p-0 wix-mt-16"' . $this->wixnova_stagger_attr( $settings ) . '>';
             foreach ( $hiring as $i => $step ) {
-                echo '<li class="card wix-d-flex wix-gap-5 wix-items-start"><span class="cond wix-fs-8 wix-c-lime700">0' . intval( $i + 1 ) . '</span><span><b class="wix-font-display wix-fs-45">' . esc_html( isset( $step['title'] ) ? $step['title'] : '' ) . '</b><br><span class="text-ink-3">' . esc_html( isset( $step['desc'] ) ? $step['desc'] : '' ) . '</span></span></li>';
+                echo '<li class="card' . ( 3 === $i ? ' bg-lime' : '' ) . '"><span class="cond wix-num">0' . intval( $i + 1 ) . '</span><h3 class="cond wix-fs-7 wix-mt-3">' . esc_html( isset( $step['title'] ) ? $step['title'] : '' ) . '</h3><p class="text-ink-3 wix-mt-2">' . esc_html( isset( $step['desc'] ) ? $step['desc'] : '' ) . '</p></li>';
             }
             echo '</ol>';
         }
